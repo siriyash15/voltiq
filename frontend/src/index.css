@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0F172A;
+  --color-surface: #1E293B;
+  --color-primary: #3B82F6;
+  --color-secondary: #22C55E;
+  --color-accent: #FACC15;
+}
+
+body {
+  background-color: #0F172A;
+  color: #F8FAFC;
+}

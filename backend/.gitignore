@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.log
+
+# Secrets & local env
+.env
+*.pem
+*serviceAccount*.json
+
+# Large downloaded raw datasets & generated artifacts
+data/raw/*.csv
+data/raw/*.json
+data/raw/acn_office_01/

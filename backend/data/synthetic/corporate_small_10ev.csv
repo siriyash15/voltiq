@@ -1,0 +1,27 @@
+vehicleId,workerId,batteryKwh,arrivalSoc,targetSoc,arrivalSlot,deadlineSlot,maxChargeKw,connectorType,source
+VEH001,WRK001,75,0.55,0.8,8,36,11.0,CCS2,synthetic
+VEH002,WRK002,82,0.39,0.82,9,26,11.0,CCS2,synthetic
+VEH003,WRK003,60,0.61,0.8,1,26,7.2,Type2,synthetic
+VEH004,WRK004,65,0.51,0.85,5,25,11.0,CCS2,synthetic
+VEH005,WRK005,82,0.52,0.83,6,25,7.2,CCS2,synthetic
+VEH006,WRK006,60,0.26,0.9,10,33,22.0,CCS2,synthetic
+VEH007,WRK007,65,0.52,0.95,3,28,7.2,CCS2,synthetic
+VEH008,WRK008,40,0.56,0.8,3,30,7.2,CCS2,synthetic
+VEH009,WRK009,60,0.48,0.8,0,26,22.0,Type2,synthetic
+VEH010,WRK010,65,0.24,0.9,1,34,7.2,CCS2,synthetic
+chargerId,stationId,lot,connectorType,maxKw,status,voltageV,maxCurrentA,source
+CHG001,CHG001,Lot-A,Type2,7.2,available,230,31.3,synthetic
+CHG002,CHG002,Lot-A,Type2,11.0,available,230,47.8,synthetic
+CHG003,CHG003,Lot-A,CCS2,22.0,available,400,55.0,synthetic
+CHG004,CHG004,Lot-B,Type2,7.2,available,230,31.3,synthetic
+workerId,workerName,department,email,workShiftStart,workShiftEnd,preferredDeparture,vehicleId,source
+WRK001,Employee 01,Engineering,employee01@example.com,09:00,18:00,18:00,VEH001,synthetic
+WRK002,Employee 02,Finance,employee02@example.com,09:00,18:00,17:00,VEH002,synthetic
+WRK003,Employee 03,HR,employee03@example.com,09:00,18:00,18:00,VEH003,synthetic
+WRK004,Employee 04,Operations,employee04@example.com,09:00,18:00,17:30,VEH004,synthetic
+WRK005,Employee 05,Sales,employee05@example.com,09:00,18:00,17:00,VEH005,synthetic
+WRK006,Employee 06,IT,employee06@example.com,09:00,18:00,16:30,VEH006,synthetic
+WRK007,Employee 07,Legal,employee07@example.com,09:00,18:00,16:30,VEH007,synthetic
+WRK008,Employee 08,Marketing,employee08@example.com,09:00,18:00,16:30,VEH008,synthetic
+WRK009,Employee 09,Engineering,employee09@example.com,09:00,18:00,16:30,VEH009,synthetic
+WRK010,Employee 10,Finance,employee10@example.com,09:00,18:00,17:30,VEH010,synthetic

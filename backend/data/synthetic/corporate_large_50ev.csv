@@ -1,0 +1,117 @@
+vehicleId,workerId,batteryKwh,arrivalSoc,targetSoc,arrivalSlot,deadlineSlot,maxChargeKw,connectorType,source
+VEH001,WRK001,40,0.27,0.84,11,28,7.2,CCS2,synthetic
+VEH002,WRK002,45,0.35,0.8,12,35,7.2,CCS2,synthetic
+VEH003,WRK003,75,0.54,0.9,11,31,7.2,CCS2,synthetic
+VEH004,WRK004,40,0.54,0.85,10,30,11.0,Type2,synthetic
+VEH005,WRK005,45,0.32,0.8,2,25,22.0,CCS2,synthetic
+VEH006,WRK006,82,0.27,0.85,11,36,22.0,CCS2,synthetic
+VEH007,WRK007,82,0.56,0.85,0,36,11.0,CCS2,synthetic
+VEH008,WRK008,82,0.32,0.67,10,31,7.2,CCS2,synthetic
+VEH009,WRK009,40,0.55,0.8,11,35,7.2,CCS2,synthetic
+VEH010,WRK010,45,0.6,0.85,6,22,11.0,Type2,synthetic
+VEH011,WRK011,82,0.45,0.78,11,31,7.2,Type2,synthetic
+VEH012,WRK012,45,0.24,0.8,3,32,22.0,Type2,synthetic
+VEH013,WRK013,60,0.41,0.85,0,23,11.0,Type2,synthetic
+VEH014,WRK014,82,0.33,0.71,7,30,7.2,Type2,synthetic
+VEH015,WRK015,40,0.38,0.9,2,25,22.0,CCS2,synthetic
+VEH016,WRK016,75,0.35,0.82,5,22,11.0,CCS2,synthetic
+VEH017,WRK017,40,0.4,0.8,4,36,11.0,CCS2,synthetic
+VEH018,WRK018,45,0.37,0.95,8,33,7.2,CCS2,synthetic
+VEH019,WRK019,75,0.45,0.9,4,32,7.2,Type2,synthetic
+VEH020,WRK020,60,0.46,0.95,10,35,7.2,CCS2,synthetic
+VEH021,WRK021,60,0.18,0.58,12,30,7.2,CCS2,synthetic
+VEH022,WRK022,75,0.23,0.75,10,29,11.0,CCS2,synthetic
+VEH023,WRK023,45,0.17,0.9,10,36,7.2,CCS2,synthetic
+VEH024,WRK024,75,0.17,0.67,6,34,7.2,Type2,synthetic
+VEH025,WRK025,45,0.58,0.8,8,24,11.0,CCS2,synthetic
+VEH026,WRK026,45,0.47,0.9,7,33,22.0,CCS2,synthetic
+VEH027,WRK027,82,0.24,0.95,6,35,11.0,Type2,synthetic
+VEH028,WRK028,40,0.17,0.85,3,29,11.0,CCS2,synthetic
+VEH029,WRK029,65,0.52,0.85,1,29,11.0,CCS2,synthetic
+VEH030,WRK030,65,0.5,0.85,7,29,22.0,Type2,synthetic
+VEH031,WRK031,82,0.51,0.79,8,25,7.2,Type2,synthetic
+VEH032,WRK032,45,0.21,0.9,1,29,11.0,CCS2,synthetic
+VEH033,WRK033,40,0.59,0.8,1,26,11.0,Type2,synthetic
+VEH034,WRK034,65,0.51,0.9,10,36,11.0,Type2,synthetic
+VEH035,WRK035,45,0.37,0.8,7,27,22.0,Type2,synthetic
+VEH036,WRK036,40,0.57,0.85,1,27,7.2,Type2,synthetic
+VEH037,WRK037,82,0.45,0.73,10,27,7.2,Type2,synthetic
+VEH038,WRK038,60,0.28,0.95,9,32,22.0,CCS2,synthetic
+VEH039,WRK039,75,0.35,0.64,12,28,7.2,CCS2,synthetic
+VEH040,WRK040,65,0.51,0.9,10,26,11.0,CCS2,synthetic
+VEH041,WRK041,75,0.32,0.9,12,31,22.0,CCS2,synthetic
+VEH042,WRK042,65,0.23,0.9,3,30,22.0,CCS2,synthetic
+VEH043,WRK043,65,0.42,0.85,0,27,11.0,CCS2,synthetic
+VEH044,WRK044,75,0.46,0.85,6,22,11.0,Type2,synthetic
+VEH045,WRK045,40,0.31,0.85,12,27,22.0,CCS2,synthetic
+VEH046,WRK046,82,0.3,0.8,1,33,7.2,Type2,synthetic
+VEH047,WRK047,45,0.6,0.8,3,34,11.0,CCS2,synthetic
+VEH048,WRK048,45,0.44,0.85,8,31,7.2,CCS2,synthetic
+VEH049,WRK049,75,0.59,0.9,4,32,7.2,Type2,synthetic
+VEH050,WRK050,65,0.18,0.75,10,28,11.0,Type2,synthetic
+chargerId,stationId,lot,connectorType,maxKw,status,voltageV,maxCurrentA,source
+CHG001,CHG001,Lot-A,Type2,7.2,available,230,31.3,synthetic
+CHG002,CHG002,Lot-A,Type2,11.0,available,230,47.8,synthetic
+CHG003,CHG003,Lot-A,CCS2,22.0,available,400,55.0,synthetic
+CHG004,CHG004,Lot-B,Type2,7.2,available,230,31.3,synthetic
+CHG005,CHG005,Lot-B,Type2,11.0,available,230,47.8,synthetic
+CHG006,CHG006,Lot-B,CCS2,22.0,available,400,55.0,synthetic
+CHG007,CHG007,Lot-C,Type2,7.2,available,230,31.3,synthetic
+CHG008,CHG008,Lot-C,Type2,11.0,available,230,47.8,synthetic
+CHG009,CHG009,Lot-C,CCS2,22.0,available,400,55.0,synthetic
+CHG010,CHG010,Lot-D,Type2,7.2,available,230,31.3,synthetic
+CHG011,CHG011,Lot-D,Type2,11.0,available,230,47.8,synthetic
+CHG012,CHG012,Lot-D,CCS2,22.0,available,400,55.0,synthetic
+CHG013,CHG013,Lot-A,Type2,7.2,available,230,31.3,synthetic
+CHG014,CHG014,Lot-A,Type2,11.0,available,230,47.8,synthetic
+workerId,workerName,department,email,workShiftStart,workShiftEnd,preferredDeparture,vehicleId,source
+WRK001,Employee 01,Engineering,employee01@example.com,09:00,18:00,17:00,VEH001,synthetic
+WRK002,Employee 02,Finance,employee02@example.com,09:00,18:00,16:30,VEH002,synthetic
+WRK003,Employee 03,HR,employee03@example.com,09:00,18:00,16:30,VEH003,synthetic
+WRK004,Employee 04,Operations,employee04@example.com,09:00,18:00,18:00,VEH004,synthetic
+WRK005,Employee 05,Sales,employee05@example.com,09:00,18:00,16:30,VEH005,synthetic
+WRK006,Employee 06,IT,employee06@example.com,09:00,18:00,17:30,VEH006,synthetic
+WRK007,Employee 07,Legal,employee07@example.com,09:00,18:00,18:00,VEH007,synthetic
+WRK008,Employee 08,Marketing,employee08@example.com,09:00,18:00,18:00,VEH008,synthetic
+WRK009,Employee 09,Engineering,employee09@example.com,09:00,18:00,16:30,VEH009,synthetic
+WRK010,Employee 10,Finance,employee10@example.com,09:00,18:00,16:30,VEH010,synthetic
+WRK011,Employee 11,HR,employee11@example.com,09:00,18:00,16:30,VEH011,synthetic
+WRK012,Employee 12,Operations,employee12@example.com,09:00,18:00,16:30,VEH012,synthetic
+WRK013,Employee 13,Sales,employee13@example.com,09:00,18:00,16:30,VEH013,synthetic
+WRK014,Employee 14,IT,employee14@example.com,09:00,18:00,18:00,VEH014,synthetic
+WRK015,Employee 15,Legal,employee15@example.com,09:00,18:00,17:30,VEH015,synthetic
+WRK016,Employee 16,Marketing,employee16@example.com,09:00,18:00,17:30,VEH016,synthetic
+WRK017,Employee 17,Engineering,employee17@example.com,09:00,18:00,16:30,VEH017,synthetic
+WRK018,Employee 18,Finance,employee18@example.com,09:00,18:00,16:30,VEH018,synthetic
+WRK019,Employee 19,HR,employee19@example.com,09:00,18:00,16:30,VEH019,synthetic
+WRK020,Employee 20,Operations,employee20@example.com,09:00,18:00,17:00,VEH020,synthetic
+WRK021,Employee 21,Sales,employee21@example.com,09:00,18:00,18:00,VEH021,synthetic
+WRK022,Employee 22,IT,employee22@example.com,09:00,18:00,18:00,VEH022,synthetic
+WRK023,Employee 23,Legal,employee23@example.com,09:00,18:00,17:00,VEH023,synthetic
+WRK024,Employee 24,Marketing,employee24@example.com,09:00,18:00,18:00,VEH024,synthetic
+WRK025,Employee 25,Engineering,employee25@example.com,09:00,18:00,17:00,VEH025,synthetic
+WRK026,Employee 26,Finance,employee26@example.com,09:00,18:00,17:30,VEH026,synthetic
+WRK027,Employee 27,HR,employee27@example.com,09:00,18:00,17:00,VEH027,synthetic
+WRK028,Employee 28,Operations,employee28@example.com,09:00,18:00,17:30,VEH028,synthetic
+WRK029,Employee 29,Sales,employee29@example.com,09:00,18:00,17:00,VEH029,synthetic
+WRK030,Employee 30,IT,employee30@example.com,09:00,18:00,17:30,VEH030,synthetic
+WRK031,Employee 31,Legal,employee31@example.com,09:00,18:00,18:00,VEH031,synthetic
+WRK032,Employee 32,Marketing,employee32@example.com,09:00,18:00,17:00,VEH032,synthetic
+WRK033,Employee 33,Engineering,employee33@example.com,09:00,18:00,17:30,VEH033,synthetic
+WRK034,Employee 34,Finance,employee34@example.com,09:00,18:00,17:30,VEH034,synthetic
+WRK035,Employee 35,HR,employee35@example.com,09:00,18:00,16:30,VEH035,synthetic
+WRK036,Employee 36,Operations,employee36@example.com,09:00,18:00,18:00,VEH036,synthetic
+WRK037,Employee 37,Sales,employee37@example.com,09:00,18:00,18:00,VEH037,synthetic
+WRK038,Employee 38,IT,employee38@example.com,09:00,18:00,17:00,VEH038,synthetic
+WRK039,Employee 39,Legal,employee39@example.com,09:00,18:00,16:30,VEH039,synthetic
+WRK040,Employee 40,Marketing,employee40@example.com,09:00,18:00,17:30,VEH040,synthetic
+WRK041,Employee 41,Engineering,employee41@example.com,09:00,18:00,17:30,VEH041,synthetic
+WRK042,Employee 42,Finance,employee42@example.com,09:00,18:00,18:00,VEH042,synthetic
+WRK043,Employee 43,HR,employee43@example.com,09:00,18:00,17:30,VEH043,synthetic
+WRK044,Employee 44,Operations,employee44@example.com,09:00,18:00,17:30,VEH044,synthetic
+WRK045,Employee 45,Sales,employee45@example.com,09:00,18:00,16:30,VEH045,synthetic
+WRK046,Employee 46,IT,employee46@example.com,09:00,18:00,17:30,VEH046,synthetic
+WRK047,Employee 47,Legal,employee47@example.com,09:00,18:00,18:00,VEH047,synthetic
+WRK048,Employee 48,Marketing,employee48@example.com,09:00,18:00,16:30,VEH048,synthetic
+WRK049,Employee 49,Engineering,employee49@example.com,09:00,18:00,16:30,VEH049,synthetic
+WRK050,Employee 50,Finance,employee50@example.com,09:00,18:00,16:30,VEH050,synthetic

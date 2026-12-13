@@ -1,0 +1,66 @@
+{
+  "modelVersion": "xgb-pa-v1",
+  "trainedAt": "2026-12-09T14:36:34.049834+00:00",
+  "trainStart": "2020-10-08T00:45:00+00:00",
+  "trainEnd": "2020-12-18T08:45:00+00:00",
+  "testStart": "2020-12-18T09:00:00+00:00",
+  "testEnd": "2021-01-05T05:00:00+00:00",
+  "trainRows": 6849,
+  "testRows": 1713,
+  "featureColumns": [
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "lag_1",
+    "lag_2",
+    "lag_4",
+    "lag_96",
+    "rolling_mean_4",
+    "rolling_max_4",
+    "rolling_mean_16",
+    "active_sessions_lag_1",
+    "arrivals_lag_1"
+  ],
+  "demandMetrics": {
+    "mae": 1.904782,
+    "rmse": 3.115316
+  },
+  "peakMetrics": {
+    "mae": 3.671627,
+    "rmse": 5.462343
+  },
+  "baselinePersistenceDemand": {
+    "mae": 1.374389,
+    "rmse": 3.077913
+  },
+  "baselineSeasonalDemand": {
+    "mae": 7.283795,
+    "rmse": 11.218919
+  },
+  "baselinePersistencePeak": {
+    "mae": 3.5943,
+    "rmse": 6.387571
+  },
+  "baselineSeasonalPeak": {
+    "mae": 7.65664,
+    "rmse": 11.775561
+  },
+  "datasetProvenance": {
+    "datasetName": "PaloAlto-EV",
+    "sourceUrl": "https://data.cityofpaloalto.org/dataviews/257812/electric-vehicle-charging-station-usage-july-2011-dec-2020/",
+    "fetchedAt": "2026-12-09T14:36:32.366066+00:00",
+    "sha256": "e65f5f5d3861cdd6bf3da2de97aabe590d7708e001db1532202eec52081ba82c",
+    "preprocessingSteps": [
+      "parse_csv_utf8_sig",
+      "convert_pacific_to_utc",
+      "filter_positive_kwh_and_valid_window",
+      "map_port_type_to_power_kw",
+      "skipped_invalid_rows:83",
+      "sort_chronologically"
+    ],
+    "source": "real"
+  },
+  "source": "real"
+}

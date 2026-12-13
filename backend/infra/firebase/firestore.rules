@@ -1,0 +1,92 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function belongsToOrg(orgId) {
+      return isSignedIn() && request.auth.token.orgId == orgId;
+    }
+
+    function isOrgAdmin(orgId) {
+      return belongsToOrg(orgId) && request.auth.token.role == 'admin';
+    }
+
+    function isOrgOperatorOrAdmin(orgId) {
+      return belongsToOrg(orgId)
+        && (request.auth.token.role == 'admin' || request.auth.token.role == 'operator');
+    }
+
+    // Default deny everywhere outside explicit org-scoped rules
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    match /orgs/{orgId} {
+      allow read: if belongsToOrg(orgId);
+      allow write: if false;
+
+      match /employees/{employeeId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if isOrgAdmin(orgId);
+      }
+
+      match /vehicles/{vehicleId} {
+        allow read: if belongsToOrg(orgId);
+        allow create, update: if isOrgOperatorOrAdmin(orgId)
+          || (belongsToOrg(orgId) && request.resource.data.ownerEmployeeId == request.auth.uid);
+        allow delete: if isOrgOperatorOrAdmin(orgId);
+      }
+
+      match /stations/{stationId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if isOrgOperatorOrAdmin(orgId);
+      }
+
+      match /sessions/{sessionId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if isOrgOperatorOrAdmin(orgId);
+      }
+
+      // Device secret hashes are strictly server-only
+      match /devices/{deviceId} {
+        allow read, write: if false;
+      }
+
+      // Telemetry, optimization runs, forecasts, and explanations are server-computed
+      match /telemetry/{telemetryId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if false;
+      }
+
+      match /optimizationRuns/{runId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if false;
+      }
+
+      match /forecasts/{forecastId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if false;
+      }
+
+      match /explanations/{explanationId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if false;
+      }
+
+      match /notifications/{notificationId} {
+        allow read: if belongsToOrg(orgId);
+        allow update: if belongsToOrg(orgId)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+        allow create, delete: if false;
+      }
+
+      match /settings/{docId} {
+        allow read: if belongsToOrg(orgId);
+        allow write: if isOrgOperatorOrAdmin(orgId);
+      }
+    }
+  }
+}

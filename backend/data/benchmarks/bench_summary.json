@@ -1,0 +1,1597 @@
+{
+  "totalRuns": 651,
+  "summary": [
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "genetic_algorithm",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.14322,
+      "scoreCi95": [
+        0.14322,
+        0.14322
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0452,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 57.564,
+      "wallTimeMsCi95": [
+        57.564,
+        57.564
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "greedy_edf",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.14322,
+      "scoreCi95": [
+        0.14322,
+        0.14322
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0452,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 0.159,
+      "wallTimeMsCi95": [
+        0.159,
+        0.159
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "milp_highs",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.11838,
+      "scoreCi95": [
+        0.11838,
+        0.11838
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.2108,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 5.857,
+      "wallTimeMsCi95": [
+        5.857,
+        5.857
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "priority",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.16823,
+      "scoreCi95": [
+        0.16823,
+        0.16823
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0452,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 0.054,
+      "wallTimeMsCi95": [
+        0.054,
+        0.054
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "pso",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.14322,
+      "scoreCi95": [
+        0.14322,
+        0.14322
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0452,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 30.854,
+      "wallTimeMsCi95": [
+        30.854,
+        30.854
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "qubo_qaoa",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.14322,
+      "scoreCi95": [
+        0.14322,
+        0.14322
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0452,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 824.717,
+      "wallTimeMsCi95": [
+        824.717,
+        824.717
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 1,
+      "avgTotalQubits": 6.0,
+      "avgCircuitDepth": 4.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "ACN-office_01 (2019-04-10)",
+      "solverId": "qubo_sa",
+      "n": 1,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.14322,
+      "scoreCi95": [
+        0.14322,
+        0.14322
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0452,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 8.951,
+      "wallTimeMsCi95": [
+        8.951,
+        8.951
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 1,
+      "avgTotalQubits": 6.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "genetic_algorithm",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.35301,
+      "scoreCi95": [
+        0.35301,
+        0.35301
+      ],
+      "costMean": 11.8781,
+      "costCi95": [
+        11.8781,
+        11.8781
+      ],
+      "peakMean": 75.3941,
+      "peakCi95": [
+        75.3941,
+        75.3941
+      ],
+      "renewableMean": 0.1387,
+      "fairnessMean": 0.7659,
+      "wallTimeMsMean": 171.063,
+      "wallTimeMsCi95": [
+        171.063,
+        171.063
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "greedy_edf",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.36558,
+      "scoreCi95": [
+        0.36558,
+        0.36558
+      ],
+      "costMean": 13.8964,
+      "costCi95": [
+        13.8964,
+        13.8964
+      ],
+      "peakMean": 75.3941,
+      "peakCi95": [
+        75.3941,
+        75.3941
+      ],
+      "renewableMean": 0.0996,
+      "fairnessMean": 0.7659,
+      "wallTimeMsMean": 0.286,
+      "wallTimeMsCi95": [
+        0.286,
+        0.286
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "milp_highs",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.3775,
+      "scoreCi95": [
+        0.3775,
+        0.3775
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0,
+      "fairnessMean": 0.0,
+      "wallTimeMsMean": 16.397,
+      "wallTimeMsCi95": [
+        16.397,
+        16.397
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "priority",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.34555,
+      "scoreCi95": [
+        0.34555,
+        0.34555
+      ],
+      "costMean": 11.0567,
+      "costCi95": [
+        11.0567,
+        11.0567
+      ],
+      "peakMean": 75.3941,
+      "peakCi95": [
+        75.3941,
+        75.3941
+      ],
+      "renewableMean": 0.1546,
+      "fairnessMean": 0.7659,
+      "wallTimeMsMean": 0.236,
+      "wallTimeMsCi95": [
+        0.236,
+        0.236
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "pso",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.36268,
+      "scoreCi95": [
+        0.36268,
+        0.36268
+      ],
+      "costMean": 13.4852,
+      "costCi95": [
+        13.4852,
+        13.4852
+      ],
+      "peakMean": 75.3941,
+      "peakCi95": [
+        75.3941,
+        75.3941
+      ],
+      "renewableMean": 0.1076,
+      "fairnessMean": 0.7659,
+      "wallTimeMsMean": 107.157,
+      "wallTimeMsCi95": [
+        107.157,
+        107.157
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "qubo_qaoa",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.36558,
+      "scoreCi95": [
+        0.36558,
+        0.36558
+      ],
+      "costMean": 13.8964,
+      "costCi95": [
+        13.8964,
+        13.8964
+      ],
+      "peakMean": 75.3941,
+      "peakCi95": [
+        75.3941,
+        75.3941
+      ],
+      "renewableMean": 0.0996,
+      "fairnessMean": 0.7659,
+      "wallTimeMsMean": 2716.89,
+      "wallTimeMsCi95": [
+        2716.89,
+        2716.89
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 6,
+      "avgTotalQubits": 98.0,
+      "avgCircuitDepth": 13.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N12 (2017-07-12)",
+      "solverId": "qubo_sa",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.36558,
+      "scoreCi95": [
+        0.36558,
+        0.36558
+      ],
+      "costMean": 13.8964,
+      "costCi95": [
+        13.8964,
+        13.8964
+      ],
+      "peakMean": 75.3941,
+      "peakCi95": [
+        75.3941,
+        75.3941
+      ],
+      "renewableMean": 0.0996,
+      "fairnessMean": 0.7659,
+      "wallTimeMsMean": 41.325,
+      "wallTimeMsCi95": [
+        41.325,
+        41.325
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 6,
+      "avgTotalQubits": 98.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "genetic_algorithm",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.29789,
+      "scoreCi95": [
+        0.29789,
+        0.29789
+      ],
+      "costMean": 7.4729,
+      "costCi95": [
+        7.4729,
+        7.4729
+      ],
+      "peakMean": 45.7941,
+      "peakCi95": [
+        45.7941,
+        45.7941
+      ],
+      "renewableMean": 0.1036,
+      "fairnessMean": 0.8524,
+      "wallTimeMsMean": 130.439,
+      "wallTimeMsCi95": [
+        130.439,
+        130.439
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "greedy_edf",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.30423,
+      "scoreCi95": [
+        0.30423,
+        0.30423
+      ],
+      "costMean": 8.0158,
+      "costCi95": [
+        8.0158,
+        8.0158
+      ],
+      "peakMean": 45.7941,
+      "peakCi95": [
+        45.7941,
+        45.7941
+      ],
+      "renewableMean": 0.0931,
+      "fairnessMean": 0.8524,
+      "wallTimeMsMean": 0.247,
+      "wallTimeMsCi95": [
+        0.247,
+        0.247
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "milp_highs",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.37875,
+      "scoreCi95": [
+        0.37875,
+        0.37875
+      ],
+      "costMean": 0.0,
+      "costCi95": [
+        0.0,
+        0.0
+      ],
+      "peakMean": 0.0,
+      "peakCi95": [
+        0.0,
+        0.0
+      ],
+      "renewableMean": 0.0,
+      "fairnessMean": 0.0,
+      "wallTimeMsMean": 58.62,
+      "wallTimeMsCi95": [
+        58.62,
+        58.62
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "priority",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.29165,
+      "scoreCi95": [
+        0.29165,
+        0.29165
+      ],
+      "costMean": 6.8807,
+      "costCi95": [
+        6.8807,
+        6.8807
+      ],
+      "peakMean": 45.7941,
+      "peakCi95": [
+        45.7941,
+        45.7941
+      ],
+      "renewableMean": 0.1151,
+      "fairnessMean": 0.8524,
+      "wallTimeMsMean": 0.167,
+      "wallTimeMsCi95": [
+        0.167,
+        0.167
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "pso",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.29733,
+      "scoreCi95": [
+        0.29733,
+        0.29733
+      ],
+      "costMean": 7.4198,
+      "costCi95": [
+        7.4198,
+        7.4198
+      ],
+      "peakMean": 45.7941,
+      "peakCi95": [
+        45.7941,
+        45.7941
+      ],
+      "renewableMean": 0.1047,
+      "fairnessMean": 0.8524,
+      "wallTimeMsMean": 76.009,
+      "wallTimeMsCi95": [
+        76.009,
+        76.009
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "qubo_qaoa",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.30423,
+      "scoreCi95": [
+        0.30423,
+        0.30423
+      ],
+      "costMean": 8.0158,
+      "costCi95": [
+        8.0158,
+        8.0158
+      ],
+      "peakMean": 45.7941,
+      "peakCi95": [
+        45.7941,
+        45.7941
+      ],
+      "renewableMean": 0.0931,
+      "fairnessMean": 0.8524,
+      "wallTimeMsMean": 2154.433,
+      "wallTimeMsCi95": [
+        2154.433,
+        2154.433
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 6,
+      "avgTotalQubits": 64.0,
+      "avgCircuitDepth": 13.0
+    },
+    {
+      "suite": "real_dataset",
+      "sizeLabel": "PaloAlto-N8 (2017-07-20)",
+      "solverId": "qubo_sa",
+      "n": 1,
+      "feasibleRate": 0.0,
+      "repairedRate": 1.0,
+      "scoreMean": 0.30423,
+      "scoreCi95": [
+        0.30423,
+        0.30423
+      ],
+      "costMean": 8.0158,
+      "costCi95": [
+        8.0158,
+        8.0158
+      ],
+      "peakMean": 45.7941,
+      "peakCi95": [
+        45.7941,
+        45.7941
+      ],
+      "renewableMean": 0.0931,
+      "fairnessMean": 0.8524,
+      "wallTimeMsMean": 30.076,
+      "wallTimeMsCi95": [
+        30.076,
+        30.076
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 6,
+      "avgTotalQubits": 64.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "genetic_algorithm",
+      "n": 30,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.18917,
+      "scoreCi95": [
+        0.17805,
+        0.20029
+      ],
+      "costMean": 13.7507,
+      "costCi95": [
+        12.7636,
+        14.7377
+      ],
+      "peakMean": 34.6217,
+      "peakCi95": [
+        32.2976,
+        36.9457
+      ],
+      "renewableMean": 0.862,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 652.23,
+      "wallTimeMsCi95": [
+        394.144,
+        910.316
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "greedy_edf",
+      "n": 30,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.31048,
+      "scoreCi95": [
+        0.29517,
+        0.32579
+      ],
+      "costMean": 17.0948,
+      "costCi95": [
+        16.0598,
+        18.1299
+      ],
+      "peakMean": 61.7125,
+      "peakCi95": [
+        57.9248,
+        65.5002
+      ],
+      "renewableMean": 0.6435,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 0.383,
+      "wallTimeMsCi95": [
+        0.253,
+        0.513
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "milp_highs",
+      "n": 30,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.1318,
+      "scoreCi95": [
+        0.10732,
+        0.15628
+      ],
+      "costMean": 11.5583,
+      "costCi95": [
+        10.1769,
+        12.9397
+      ],
+      "peakMean": 24.8121,
+      "peakCi95": [
+        18.2926,
+        31.3317
+      ],
+      "renewableMean": 0.9906,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 8266.675,
+      "wallTimeMsCi95": [
+        8172.463,
+        8360.888
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "priority",
+      "n": 30,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.19847,
+      "scoreCi95": [
+        0.18073,
+        0.2162
+      ],
+      "costMean": 11.5951,
+      "costCi95": [
+        10.8153,
+        12.3748
+      ],
+      "peakMean": 40.4244,
+      "peakCi95": [
+        34.3293,
+        46.5195
+      ],
+      "renewableMean": 0.9936,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 1.971,
+      "wallTimeMsCi95": [
+        -0.797,
+        4.739
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "pso",
+      "n": 30,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.1989,
+      "scoreCi95": [
+        0.18484,
+        0.21296
+      ],
+      "costMean": 13.9762,
+      "costCi95": [
+        12.9576,
+        14.9947
+      ],
+      "peakMean": 36.971,
+      "peakCi95": [
+        34.1145,
+        39.8275
+      ],
+      "renewableMean": 0.8481,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 459.914,
+      "wallTimeMsCi95": [
+        313.258,
+        606.571
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "qubo_qaoa",
+      "n": 30,
+      "feasibleRate": 0.9667,
+      "repairedRate": 0.0333,
+      "scoreMean": 0.30923,
+      "scoreCi95": [
+        0.29367,
+        0.32478
+      ],
+      "costMean": 18.003,
+      "costCi95": [
+        16.8552,
+        19.1507
+      ],
+      "peakMean": 61.3769,
+      "peakCi95": [
+        57.7459,
+        65.0079
+      ],
+      "renewableMean": 0.6806,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 8390.464,
+      "wallTimeMsCi95": [
+        7165.596,
+        9615.331
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 12,
+      "avgTotalQubits": 179.0,
+      "avgCircuitDepth": 25.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=12",
+      "solverId": "qubo_sa",
+      "n": 30,
+      "feasibleRate": 1.0,
+      "repairedRate": 0.0,
+      "scoreMean": 0.32027,
+      "scoreCi95": [
+        0.30602,
+        0.33452
+      ],
+      "costMean": 18.5008,
+      "costCi95": [
+        17.391,
+        19.6106
+      ],
+      "peakMean": 63.6598,
+      "peakCi95": [
+        60.087,
+        67.2326
+      ],
+      "renewableMean": 0.6649,
+      "fairnessMean": 1.0,
+      "wallTimeMsMean": 245.106,
+      "wallTimeMsCi95": [
+        145.468,
+        344.743
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 12,
+      "avgTotalQubits": 166.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "genetic_algorithm",
+      "n": 30,
+      "feasibleRate": 0.7,
+      "repairedRate": 0.3,
+      "scoreMean": 0.24419,
+      "scoreCi95": [
+        0.23287,
+        0.2555
+      ],
+      "costMean": 5.6579,
+      "costCi95": [
+        5.1833,
+        6.1326
+      ],
+      "peakMean": 19.845,
+      "peakCi95": [
+        18.6585,
+        21.0315
+      ],
+      "renewableMean": 0.9434,
+      "fairnessMean": 0.9995,
+      "wallTimeMsMean": 217.662,
+      "wallTimeMsCi95": [
+        153.371,
+        281.954
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "greedy_edf",
+      "n": 30,
+      "feasibleRate": 0.7,
+      "repairedRate": 0.0,
+      "scoreMean": 0.31036,
+      "scoreCi95": [
+        0.29851,
+        0.32222
+      ],
+      "costMean": 6.0957,
+      "costCi95": [
+        5.6806,
+        6.5107
+      ],
+      "peakMean": 25.1127,
+      "peakCi95": [
+        24.2795,
+        25.9459
+      ],
+      "renewableMean": 0.8048,
+      "fairnessMean": 0.9995,
+      "wallTimeMsMean": 0.104,
+      "wallTimeMsCi95": [
+        0.097,
+        0.111
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "milp_highs",
+      "n": 30,
+      "feasibleRate": 0.7,
+      "repairedRate": 0.0,
+      "scoreMean": 0.27433,
+      "scoreCi95": [
+        0.22683,
+        0.32183
+      ],
+      "costMean": 3.8867,
+      "costCi95": [
+        2.8536,
+        4.9198
+      ],
+      "peakMean": 9.4446,
+      "peakCi95": [
+        6.7635,
+        12.1257
+      ],
+      "renewableMean": 0.6809,
+      "fairnessMean": 0.7,
+      "wallTimeMsMean": 5348.432,
+      "wallTimeMsCi95": [
+        3994.612,
+        6702.253
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "priority",
+      "n": 30,
+      "feasibleRate": 0.7,
+      "repairedRate": 0.0,
+      "scoreMean": 0.2773,
+      "scoreCi95": [
+        0.26713,
+        0.28747
+      ],
+      "costMean": 6.1496,
+      "costCi95": [
+        5.6606,
+        6.6385
+      ],
+      "peakMean": 22.0464,
+      "peakCi95": [
+        20.8403,
+        23.2525
+      ],
+      "renewableMean": 0.9558,
+      "fairnessMean": 0.9995,
+      "wallTimeMsMean": 0.388,
+      "wallTimeMsCi95": [
+        -0.026,
+        0.802
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "pso",
+      "n": 30,
+      "feasibleRate": 0.7,
+      "repairedRate": 0.3,
+      "scoreMean": 0.25005,
+      "scoreCi95": [
+        0.23704,
+        0.26305
+      ],
+      "costMean": 5.7717,
+      "costCi95": [
+        5.3069,
+        6.2365
+      ],
+      "peakMean": 20.1754,
+      "peakCi95": [
+        18.7304,
+        21.6204
+      ],
+      "renewableMean": 0.9385,
+      "fairnessMean": 0.9995,
+      "wallTimeMsMean": 145.062,
+      "wallTimeMsCi95": [
+        97.444,
+        192.681
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "qubo_qaoa",
+      "n": 30,
+      "feasibleRate": 0.6333,
+      "repairedRate": 0.3667,
+      "scoreMean": 0.30675,
+      "scoreCi95": [
+        0.29412,
+        0.31938
+      ],
+      "costMean": 6.1828,
+      "costCi95": [
+        5.7457,
+        6.6199
+      ],
+      "peakMean": 24.6648,
+      "peakCi95": [
+        23.6353,
+        25.6942
+      ],
+      "renewableMean": 0.8125,
+      "fairnessMean": 0.9988,
+      "wallTimeMsMean": 2890.164,
+      "wallTimeMsCi95": [
+        2447.771,
+        3332.556
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 12,
+      "avgTotalQubits": 62.2,
+      "avgCircuitDepth": 23.7
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=4",
+      "solverId": "qubo_sa",
+      "n": 30,
+      "feasibleRate": 0.7,
+      "repairedRate": 0.3,
+      "scoreMean": 0.31335,
+      "scoreCi95": [
+        0.30198,
+        0.32472
+      ],
+      "costMean": 6.2418,
+      "costCi95": [
+        5.7993,
+        6.6843
+      ],
+      "peakMean": 25.234,
+      "peakCi95": [
+        24.4758,
+        25.9923
+      ],
+      "renewableMean": 0.8048,
+      "fairnessMean": 0.9995,
+      "wallTimeMsMean": 94.279,
+      "wallTimeMsCi95": [
+        54.12,
+        134.439
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 12,
+      "avgTotalQubits": 60.6,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "genetic_algorithm",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0667,
+      "scoreMean": 0.20397,
+      "scoreCi95": [
+        0.19286,
+        0.21509
+      ],
+      "costMean": 9.5114,
+      "costCi95": [
+        8.8327,
+        10.1901
+      ],
+      "peakMean": 29.2799,
+      "peakCi95": [
+        27.3031,
+        31.2567
+      ],
+      "renewableMean": 0.8831,
+      "fairnessMean": 0.9998,
+      "wallTimeMsMean": 370.075,
+      "wallTimeMsCi95": [
+        254.711,
+        485.439
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "greedy_edf",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0,
+      "scoreMean": 0.33147,
+      "scoreCi95": [
+        0.31867,
+        0.34428
+      ],
+      "costMean": 11.6623,
+      "costCi95": [
+        10.8651,
+        12.4594
+      ],
+      "peakMean": 50.4845,
+      "peakCi95": [
+        48.3104,
+        52.6585
+      ],
+      "renewableMean": 0.6405,
+      "fairnessMean": 0.9998,
+      "wallTimeMsMean": 0.286,
+      "wallTimeMsCi95": [
+        0.192,
+        0.38
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "milp_highs",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0,
+      "scoreMean": 0.14766,
+      "scoreCi95": [
+        0.11431,
+        0.18101
+      ],
+      "costMean": 7.5727,
+      "costCi95": [
+        6.4205,
+        8.725
+      ],
+      "peakMean": 14.1803,
+      "peakCi95": [
+        12.2341,
+        16.1265
+      ],
+      "renewableMean": 0.9227,
+      "fairnessMean": 0.9333,
+      "wallTimeMsMean": 7688.748,
+      "wallTimeMsCi95": [
+        7020.187,
+        8357.308
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "priority",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0,
+      "scoreMean": 0.21709,
+      "scoreCi95": [
+        0.20138,
+        0.23281
+      ],
+      "costMean": 9.1096,
+      "costCi95": [
+        8.3224,
+        9.8967
+      ],
+      "peakMean": 31.0741,
+      "peakCi95": [
+        27.3982,
+        34.7501
+      ],
+      "renewableMean": 0.9776,
+      "fairnessMean": 0.9998,
+      "wallTimeMsMean": 0.203,
+      "wallTimeMsCi95": [
+        0.191,
+        0.216
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "pso",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0667,
+      "scoreMean": 0.21437,
+      "scoreCi95": [
+        0.20292,
+        0.22582
+      ],
+      "costMean": 9.4909,
+      "costCi95": [
+        8.8764,
+        10.1054
+      ],
+      "peakMean": 31.8351,
+      "peakCi95": [
+        29.4953,
+        34.1749
+      ],
+      "renewableMean": 0.8736,
+      "fairnessMean": 0.9998,
+      "wallTimeMsMean": 278.953,
+      "wallTimeMsCi95": [
+        197.573,
+        360.333
+      ],
+      "isSimulated": false,
+      "maxSubproblemQubits": 0,
+      "avgTotalQubits": 0.0,
+      "avgCircuitDepth": 0.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "qubo_qaoa",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0667,
+      "scoreMean": 0.32883,
+      "scoreCi95": [
+        0.31648,
+        0.34119
+      ],
+      "costMean": 12.0831,
+      "costCi95": [
+        11.3099,
+        12.8564
+      ],
+      "peakMean": 50.0189,
+      "peakCi95": [
+        47.5412,
+        52.4966
+      ],
+      "renewableMean": 0.6722,
+      "fairnessMean": 0.9995,
+      "wallTimeMsMean": 6508.031,
+      "wallTimeMsCi95": [
+        4953.133,
+        8062.93
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 12,
+      "avgTotalQubits": 118.4,
+      "avgCircuitDepth": 25.0
+    },
+    {
+      "suite": "synthetic_sweep",
+      "sizeLabel": "N=8",
+      "solverId": "qubo_sa",
+      "n": 30,
+      "feasibleRate": 0.9333,
+      "repairedRate": 0.0667,
+      "scoreMean": 0.34193,
+      "scoreCi95": [
+        0.33202,
+        0.35184
+      ],
+      "costMean": 12.5873,
+      "costCi95": [
+        11.8022,
+        13.3725
+      ],
+      "peakMean": 51.6601,
+      "peakCi95": [
+        49.7511,
+        53.569
+      ],
+      "renewableMean": 0.6527,
+      "fairnessMean": 0.9998,
+      "wallTimeMsMean": 195.79,
+      "wallTimeMsCi95": [
+        114.539,
+        277.04
+      ],
+      "isSimulated": true,
+      "maxSubproblemQubits": 12,
+      "avgTotalQubits": 108.3,
+      "avgCircuitDepth": 0.0
+    }
+  ],
+  "wilcoxonPaired": [
+    {
+      "sizeLabel": "N=12",
+      "solverA": "milp_highs",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.17868,
+      "statistic": 0.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=12",
+      "solverA": "genetic_algorithm",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.12131,
+      "statistic": 0.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=12",
+      "solverA": "qubo_sa",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": 0.00979,
+      "statistic": 21.0,
+      "pValue": 1e-06
+    },
+    {
+      "sizeLabel": "N=12",
+      "solverA": "qubo_qaoa",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.00125,
+      "statistic": 207.0,
+      "pValue": 0.612006
+    },
+    {
+      "sizeLabel": "N=12",
+      "solverA": "qubo_qaoa",
+      "solverB": "milp_highs",
+      "n": 30,
+      "meanDiff": 0.17742,
+      "statistic": 0.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=12",
+      "solverA": "qubo_sa",
+      "solverB": "milp_highs",
+      "n": 30,
+      "meanDiff": 0.18847,
+      "statistic": 0.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=4",
+      "solverA": "milp_highs",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.03603,
+      "statistic": 187.0,
+      "pValue": 0.359878
+    },
+    {
+      "sizeLabel": "N=4",
+      "solverA": "genetic_algorithm",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.06618,
+      "statistic": 0.0,
+      "pValue": 3e-06
+    },
+    {
+      "sizeLabel": "N=4",
+      "solverA": "qubo_sa",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": 0.00299,
+      "statistic": 0.0,
+      "pValue": 0.002218
+    },
+    {
+      "sizeLabel": "N=4",
+      "solverA": "qubo_qaoa",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.00361,
+      "statistic": 133.0,
+      "pValue": 0.62717
+    },
+    {
+      "sizeLabel": "N=4",
+      "solverA": "qubo_qaoa",
+      "solverB": "milp_highs",
+      "n": 30,
+      "meanDiff": 0.03242,
+      "statistic": 196.0,
+      "pValue": 0.464545
+    },
+    {
+      "sizeLabel": "N=4",
+      "solverA": "qubo_sa",
+      "solverB": "milp_highs",
+      "n": 30,
+      "meanDiff": 0.03902,
+      "statistic": 184.0,
+      "pValue": 0.32847
+    },
+    {
+      "sizeLabel": "N=8",
+      "solverA": "milp_highs",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.18381,
+      "statistic": 5.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=8",
+      "solverA": "genetic_algorithm",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.1275,
+      "statistic": 0.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=8",
+      "solverA": "qubo_sa",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": 0.01046,
+      "statistic": 39.0,
+      "pValue": 0.000114
+    },
+    {
+      "sizeLabel": "N=8",
+      "solverA": "qubo_qaoa",
+      "solverB": "greedy_edf",
+      "n": 30,
+      "meanDiff": -0.00264,
+      "statistic": 194.0,
+      "pValue": 0.439967
+    },
+    {
+      "sizeLabel": "N=8",
+      "solverA": "qubo_qaoa",
+      "solverB": "milp_highs",
+      "n": 30,
+      "meanDiff": 0.18117,
+      "statistic": 5.0,
+      "pValue": 0.0
+    },
+    {
+      "sizeLabel": "N=8",
+      "solverA": "qubo_sa",
+      "solverB": "milp_highs",
+      "n": 30,
+      "meanDiff": 0.19427,
+      "statistic": 3.0,
+      "pValue": 0.0
+    }
+  ]
+}

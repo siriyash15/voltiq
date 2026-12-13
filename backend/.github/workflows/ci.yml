@@ -1,0 +1,81 @@
+name: VoltIQ CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend-quality-and-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend & dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]" -e packages/optimizer -e packages/forecast -e packages/simulator
+      - name: Lint & Strict Typecheck
+        run: |
+          python -m ruff check .
+          python -m mypy apps/api packages/optimizer/src packages/forecast/src packages/simulator/src scripts infra/rules-tests
+      - name: Verify OpenAPI export matches committed schema
+        run: |
+          python scripts/export_openapi.py
+      - name: Unit, Contract, ML & Hypothesis Property Tests
+        run: |
+          python -m pytest apps/api/tests packages/optimizer/tests packages/forecast/tests packages/simulator/tests/test_simulator.py packages/simulator/tests/test_simulator_smoke.py -p no:langsmith -v
+
+  frontend-quality-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run build
+
+  fullstack-e2e-and-rules:
+    runs-on: ubuntu-latest
+    needs: [backend-quality-and-tests, frontend-quality-and-build]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Start Compose stack
+        working-directory: backend
+        run: docker compose up -d --build --wait
+      - name: Install test clients & Playwright
+        run: |
+          pip install httpx pytest firebase-admin pydantic
+          cd frontend && npm ci && npx playwright install --with-deps chromium
+      - name: Run Emulator Security Rules & Live Simulator Pipeline Tests
+        working-directory: backend
+        run: |
+          python -m pytest infra/rules-tests/test_emulator_and_rules.py packages/simulator/tests/test_live_pipeline.py -p no:langsmith -v
+      - name: Seed Demo Org & Run Playwright E2E
+        run: |
+          python backend/scripts/seed_demo.py
+          cd frontend && npx playwright test
+      - name: Tear down Compose stack
+        if: always()
+        working-directory: backend
+        run: docker compose down -v
