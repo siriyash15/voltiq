@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import json
 import os
 from functools import lru_cache
 from typing import Any
 
 import firebase_admin
 from firebase_admin import auth as fb_auth
+from firebase_admin import credentials as fb_credentials
 from firebase_admin import firestore as fb_firestore
 from google.auth.credentials import AnonymousCredentials
 from google.cloud.firestore import Client as FirestoreClient
@@ -17,10 +19,10 @@ from app.core.config import get_settings
 
 def _sync_emulator_env() -> None:
     settings = get_settings()
-    if settings.firebase_auth_emulator_host and "FIREBASE_AUTH_EMULATOR_HOST" not in os.environ:
-        os.environ["FIREBASE_AUTH_EMULATOR_HOST"] = settings.firebase_auth_emulator_host
-    if settings.firestore_emulator_host and "FIRESTORE_EMULATOR_HOST" not in os.environ:
-        os.environ["FIRESTORE_EMULATOR_HOST"] = settings.firestore_emulator_host
+    if settings.firebase_auth_emulator_host:
+        os.environ.setdefault("FIREBASE_AUTH_EMULATOR_HOST", settings.firebase_auth_emulator_host)
+    if settings.firestore_emulator_host:
+        os.environ.setdefault("FIRESTORE_EMULATOR_HOST", settings.firestore_emulator_host)
     os.environ.setdefault("GOOGLE_CLOUD_PROJECT", settings.firebase_project_id)
 
 
@@ -31,8 +33,13 @@ def get_firebase_app() -> firebase_admin.App:
     try:
         return firebase_admin.get_app()
     except ValueError:
+        cred: fb_credentials.Base | None = None
+        if settings.firebase_service_account_json:
+            info = json.loads(settings.firebase_service_account_json)
+            cred = fb_credentials.Certificate(info)
         return firebase_admin.initialize_app(
-            options={"projectId": settings.firebase_project_id}
+            credential=cred,
+            options={"projectId": settings.firebase_project_id},
         )
 
 
