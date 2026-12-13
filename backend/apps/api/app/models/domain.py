@@ -276,6 +276,15 @@ class OptimizationRunStatus(StrEnum):
     FAILED = "FAILED"
 
 
+class SolverExecutionStatus(StrEnum):
+    QUEUED = "QUEUED"
+    RUNNING = "RUNNING"
+    DONE = "DONE"
+    FAILED = "FAILED"
+    SKIPPED = "SKIPPED"
+    TIMED_OUT = "TIMED_OUT"
+
+
 class ObjectiveWeightsSchema(CamelModel):
     waiting_time: float = Field(default=0.20, ge=0.0)
     energy_cost: float = Field(default=0.25, ge=0.0)
@@ -300,6 +309,8 @@ class OptimizationRunRequest(CamelModel):
     allow_repair: bool = True
     use_forecast_headroom: bool = True
     num_slots: int = Field(default=40, ge=4, le=96)
+    solver_timeout_seconds: float = Field(default=25.0, ge=1.0, le=300.0)
+    max_qaoa_qubits: int = Field(default=400, ge=1, le=50000)
     weights: ObjectiveWeightsSchema | None = None
     vehicle_ids: list[str] | None = None
     station_ids: list[str] | None = None
@@ -333,18 +344,34 @@ class AllocationItem(CamelModel):
     power_kw: float
 
 
+class SolverProgressItem(CamelModel):
+    solver_id: SolverId
+    status: SolverExecutionStatus = SolverExecutionStatus.QUEUED
+    started_at: datetime | None = None
+    completed_at: datetime | None = None
+    elapsed_ms: float | None = None
+    error_message: str | None = None
+    skip_reason: str | None = None
+    estimated_qubits: int | None = None
+
+
 class SolverResultSummary(CamelModel):
     solver_id: SolverId
-    feasible: bool
-    repaired: bool
+    status: SolverExecutionStatus = SolverExecutionStatus.DONE
+    feasible: bool = False
+    repaired: bool = False
     raw_feasible: bool | None = None
-    metrics: OptimizationMetricsSummary
+    metrics: OptimizationMetricsSummary | None = None
     raw_metrics: OptimizationMetricsSummary | None = None
-    wall_time_ms: float
+    wall_time_ms: float = 0.0
     mip_gap: float | None = None
     quantum_telemetry: QuantumTelemetrySummary | None = None
     unmet_energy_kwh_by_vehicle: dict[str, float] = Field(default_factory=dict)
     violation_count: int = 0
+    violation_reasons: list[str] = Field(default_factory=list)
+    error_message: str | None = None
+    skip_reason: str | None = None
+    estimated_qubits: int | None = None
     notes: str | None = None
     allocations: list[AllocationItem] = Field(default_factory=list)
 
@@ -358,9 +385,11 @@ class OptimizationRunRecord(CamelModel):
     station_count: int
     num_slots: int
     requested_solvers: list[SolverId]
+    solver_progress: list[SolverProgressItem] = Field(default_factory=list)
     results: list[SolverResultSummary] = Field(default_factory=list)
     best_solver_id: SolverId | None = None
     error_message: str | None = None
+    error_traceback: str | None = None
     created_at: datetime
     completed_at: datetime | None = None
 

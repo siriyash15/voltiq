@@ -69,12 +69,14 @@ export function AnalyticsPage() {
             <div className="h-80 w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart
-                  data={(latest.results ?? []).map((r) => ({
-                    solverId: r.solverId,
-                    costUsd: r.metrics.totalEnergyCost,
-                    peakKw: r.metrics.peakGridKw,
-                    fairnessPct: Number((r.metrics.jainsFairnessIndex * 100).toFixed(1)),
-                  }))}
+                  data={(latest.results ?? [])
+                    .filter((r) => r.status === 'DONE' && r.metrics !== null && r.metrics !== undefined)
+                    .map((r) => ({
+                      solverId: r.solverId,
+                      costUsd: r.metrics?.totalEnergyCost ?? 0,
+                      peakKw: r.metrics?.peakGridKw ?? 0,
+                      fairnessPct: Number(((r.metrics?.jainsFairnessIndex ?? 0) * 100).toFixed(1)),
+                    }))}
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#334155" />
                   <XAxis dataKey="solverId" stroke="#94A3B8" fontSize={12} />

@@ -31,6 +31,7 @@ from app.models.domain import (
     SessionTransitionRequest,
     SiteSettingsRecord,
     SiteSettingsUpdate,
+    SolverExecutionStatus,
     SolverTrendPoint,
     StationCreate,
     StationRecord,
@@ -634,10 +635,16 @@ class OrgFirestoreRepository:
             data_source = latest.data_source
             if latest.best_solver_id is not None:
                 best_res = next(
-                    (r for r in latest.results if r.solver_id == latest.best_solver_id),
+                    (
+                        r
+                        for r in latest.results
+                        if r.solver_id == latest.best_solver_id
+                        and r.status == SolverExecutionStatus.DONE
+                        and r.metrics is not None
+                    ),
                     None,
                 )
-                if best_res is not None:
+                if best_res is not None and best_res.metrics is not None:
                     latest_best_solver = best_res.solver_id
                     latest_best_score = best_res.metrics.weighted_score
                     latest_cost = best_res.metrics.total_energy_cost
@@ -645,6 +652,8 @@ class OrgFirestoreRepository:
                     latest_ren = best_res.metrics.renewable_utilization
                     latest_fair = best_res.metrics.jains_fairness_index
             for res in latest.results:
+                if res.status != SolverExecutionStatus.DONE or res.metrics is None:
+                    continue
                 comparison.append(
                     SolverTrendPoint(
                         run_id=latest.run_id,

@@ -13,6 +13,8 @@ from app.models.domain import (
     OptimizationRunRecord,
     OptimizationRunRequest,
     OptimizationRunStatus,
+    SolverExecutionStatus,
+    SolverProgressItem,
 )
 from app.repositories.firestore_repo import OrgFirestoreRepository
 from app.routers.deps import get_repo, ok_envelope
@@ -58,6 +60,10 @@ async def create_run(
         station_count=len(body.station_ids or repo.list_stations(ctx.org_id)),
         num_slots=body.num_slots,
         requested_solvers=body.solvers,
+        solver_progress=[
+            SolverProgressItem(solver_id=sid, status=SolverExecutionStatus.QUEUED)
+            for sid in body.solvers
+        ],
         results=[],
         created_at=now,
     )

@@ -8,9 +8,6 @@ from dataclasses import dataclass
 import dimod
 import numpy as np
 from dwave.samplers import SimulatedAnnealingSampler
-from qiskit import QuantumCircuit, transpile
-from qiskit.circuit import ParameterVector
-from qiskit_aer import AerSimulator
 from scipy.optimize import minimize
 
 from optimizer.contracts import MAX_QAOA_SUBPROBLEM_QUBITS, SolverId
@@ -32,6 +29,19 @@ class _QuboCandidate:
     si: int
     t: int
     power_kw: float
+
+
+def estimate_qubo_qubits(problem: SchedulingProblem) -> int:
+    """Count binary decision variables (qubits) for an undecomposed QUBO formulation."""
+    total = 0
+    for v in problem.vehicles:
+        active_slots = max(0, v.deadline_slot - v.arrival_slot)
+        if active_slots == 0:
+            continue
+        for s in problem.stations:
+            pos_levels = [p for p in problem.feasible_power_levels(v, s) if p > POWER_TOL]
+            total += active_slots * len(pos_levels)
+    return total
 
 
 def _build_subproblem_qubo(
@@ -149,6 +159,10 @@ def _solve_qubo_with_qaoa_aer(
         raise ValueError(
             f"Sub-problem qubit count {n_vars} exceeds limit {MAX_QAOA_SUBPROBLEM_QUBITS}"
         )
+
+    from qiskit import QuantumCircuit, transpile
+    from qiskit.circuit import ParameterVector
+    from qiskit_aer import AerSimulator
 
     bqm = dimod.BinaryQuadraticModel.from_qubo(q)
     for idx in range(n_vars):

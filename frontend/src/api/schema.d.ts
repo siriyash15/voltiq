@@ -1223,11 +1223,15 @@ export interface components {
             numSlots: number;
             /** Requestedsolvers */
             requestedSolvers: components["schemas"]["SolverId"][];
+            /** Solverprogress */
+            solverProgress?: components["schemas"]["SolverProgressItem"][];
             /** Results */
             results?: components["schemas"]["SolverResultSummary"][];
             bestSolverId?: components["schemas"]["SolverId"] | null;
             /** Errormessage */
             errorMessage?: string | null;
+            /** Errortraceback */
+            errorTraceback?: string | null;
             /**
              * Createdat
              * Format: date-time
@@ -1260,6 +1264,16 @@ export interface components {
              * @default 40
              */
             numSlots: number;
+            /**
+             * Solvertimeoutseconds
+             * @default 25
+             */
+            solverTimeoutSeconds: number;
+            /**
+             * Maxqaoaqubits
+             * @default 400
+             */
+            maxQaoaQubits: number;
             weights?: components["schemas"]["ObjectiveWeightsSchema"] | null;
             /** Vehicleids */
             vehicleIds?: string[] | null;
@@ -1398,22 +1412,56 @@ export interface components {
             defaultWeights: components["schemas"]["ObjectiveWeightsSchema"];
         };
         /**
+         * SolverExecutionStatus
+         * @enum {string}
+         */
+        SolverExecutionStatus: "QUEUED" | "RUNNING" | "DONE" | "FAILED" | "SKIPPED" | "TIMED_OUT";
+        /**
          * SolverId
          * @enum {string}
          */
         SolverId: "greedy_edf" | "priority" | "genetic_algorithm" | "pso" | "milp_highs" | "qubo_sa" | "qubo_qaoa";
+        /** SolverProgressItem */
+        SolverProgressItem: {
+            solverId: components["schemas"]["SolverId"];
+            /** @default QUEUED */
+            status: components["schemas"]["SolverExecutionStatus"];
+            /** Startedat */
+            startedAt?: string | null;
+            /** Completedat */
+            completedAt?: string | null;
+            /** Elapsedms */
+            elapsedMs?: number | null;
+            /** Errormessage */
+            errorMessage?: string | null;
+            /** Skipreason */
+            skipReason?: string | null;
+            /** Estimatedqubits */
+            estimatedQubits?: number | null;
+        };
         /** SolverResultSummary */
         SolverResultSummary: {
             solverId: components["schemas"]["SolverId"];
-            /** Feasible */
+            /** @default DONE */
+            status: components["schemas"]["SolverExecutionStatus"];
+            /**
+             * Feasible
+             * @default false
+             */
             feasible: boolean;
-            /** Repaired */
+            /**
+             * Repaired
+             * @default false
+             */
             repaired: boolean;
             /** Rawfeasible */
             rawFeasible?: boolean | null;
-            metrics: components["schemas"]["OptimizationMetricsSummary"];
+            metrics?: components["schemas"]["OptimizationMetricsSummary"] | null;
             rawMetrics?: components["schemas"]["OptimizationMetricsSummary"] | null;
-            /** Walltimems */
+            /**
+             * Walltimems
+             * @default 0
+             */
             wallTimeMs: number;
             /** Mipgap */
             mipGap?: number | null;
@@ -1427,6 +1475,14 @@ export interface components {
              * @default 0
              */
             violationCount: number;
+            /** Violationreasons */
+            violationReasons?: string[];
+            /** Errormessage */
+            errorMessage?: string | null;
+            /** Skipreason */
+            skipReason?: string | null;
+            /** Estimatedqubits */
+            estimatedQubits?: number | null;
             /** Notes */
             notes?: string | null;
             /** Allocations */

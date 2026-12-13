@@ -5742,6 +5742,13 @@
             "type": "array",
             "title": "Requestedsolvers"
           },
+          "solverProgress": {
+            "items": {
+              "$ref": "#/components/schemas/SolverProgressItem"
+            },
+            "type": "array",
+            "title": "Solverprogress"
+          },
           "results": {
             "items": {
               "$ref": "#/components/schemas/SolverResultSummary"
@@ -5769,6 +5776,17 @@
               }
             ],
             "title": "Errormessage"
+          },
+          "errorTraceback": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errortraceback"
           },
           "createdAt": {
             "type": "string",
@@ -5833,6 +5851,20 @@
             "minimum": 4.0,
             "title": "Numslots",
             "default": 40
+          },
+          "solverTimeoutSeconds": {
+            "type": "number",
+            "maximum": 300.0,
+            "minimum": 1.0,
+            "title": "Solvertimeoutseconds",
+            "default": 25.0
+          },
+          "maxQaoaQubits": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Maxqaoaqubits",
+            "default": 400
           },
           "weights": {
             "anyOf": [
@@ -6215,6 +6247,18 @@
         ],
         "title": "SiteSettingsUpdate"
       },
+      "SolverExecutionStatus": {
+        "type": "string",
+        "enum": [
+          "QUEUED",
+          "RUNNING",
+          "DONE",
+          "FAILED",
+          "SKIPPED",
+          "TIMED_OUT"
+        ],
+        "title": "SolverExecutionStatus"
+      },
       "SolverId": {
         "type": "string",
         "enum": [
@@ -6228,18 +6272,108 @@
         ],
         "title": "SolverId"
       },
+      "SolverProgressItem": {
+        "properties": {
+          "solverId": {
+            "$ref": "#/components/schemas/SolverId"
+          },
+          "status": {
+            "$ref": "#/components/schemas/SolverExecutionStatus",
+            "default": "QUEUED"
+          },
+          "startedAt": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Startedat"
+          },
+          "completedAt": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Completedat"
+          },
+          "elapsedMs": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Elapsedms"
+          },
+          "errorMessage": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errormessage"
+          },
+          "skipReason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Skipreason"
+          },
+          "estimatedQubits": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Estimatedqubits"
+          }
+        },
+        "type": "object",
+        "required": [
+          "solverId"
+        ],
+        "title": "SolverProgressItem"
+      },
       "SolverResultSummary": {
         "properties": {
           "solverId": {
             "$ref": "#/components/schemas/SolverId"
           },
+          "status": {
+            "$ref": "#/components/schemas/SolverExecutionStatus",
+            "default": "DONE"
+          },
           "feasible": {
             "type": "boolean",
-            "title": "Feasible"
+            "title": "Feasible",
+            "default": false
           },
           "repaired": {
             "type": "boolean",
-            "title": "Repaired"
+            "title": "Repaired",
+            "default": false
           },
           "rawFeasible": {
             "anyOf": [
@@ -6253,7 +6387,14 @@
             "title": "Rawfeasible"
           },
           "metrics": {
-            "$ref": "#/components/schemas/OptimizationMetricsSummary"
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/OptimizationMetricsSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "rawMetrics": {
             "anyOf": [
@@ -6267,7 +6408,8 @@
           },
           "wallTimeMs": {
             "type": "number",
-            "title": "Walltimems"
+            "title": "Walltimems",
+            "default": 0.0
           },
           "mipGap": {
             "anyOf": [
@@ -6302,6 +6444,46 @@
             "title": "Violationcount",
             "default": 0
           },
+          "violationReasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Violationreasons"
+          },
+          "errorMessage": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errormessage"
+          },
+          "skipReason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Skipreason"
+          },
+          "estimatedQubits": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Estimatedqubits"
+          },
           "notes": {
             "anyOf": [
               {
@@ -6323,11 +6505,7 @@
         },
         "type": "object",
         "required": [
-          "solverId",
-          "feasible",
-          "repaired",
-          "metrics",
-          "wallTimeMs"
+          "solverId"
         ],
         "title": "SolverResultSummary"
       },

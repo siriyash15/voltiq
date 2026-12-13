@@ -7,7 +7,11 @@ from optimizer.solvers.base import Solver, finalize_solver_result, repair_schedu
 from optimizer.solvers.heuristics import GreedyEdfSolver, PrioritySolver
 from optimizer.solvers.metaheuristics import GeneticAlgorithmSolver, PsoSolver
 from optimizer.solvers.milp import MilpHighsSolver, compute_milp_objective
-from optimizer.solvers.qubo import QuboQaoaSolver, QuboSimulatedAnnealingSolver
+from optimizer.solvers.qubo import (
+    QuboQaoaSolver,
+    QuboSimulatedAnnealingSolver,
+    estimate_qubo_qubits,
+)
 
 ALL_SOLVER_CLASSES: dict[SolverId, type[Solver]] = {
     SolverId.GREEDY_EDF: GreedyEdfSolver,
@@ -42,6 +46,7 @@ __all__ = [
     "QuboSimulatedAnnealingSolver",
     "Solver",
     "compute_milp_objective",
+    "estimate_qubo_qubits",
     "finalize_solver_result",
     "get_solver",
     "list_solvers",

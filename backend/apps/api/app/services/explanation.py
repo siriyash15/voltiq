@@ -11,7 +11,12 @@ from google import genai
 from google.genai import types
 
 from app.core.config import get_settings
-from app.models.domain import ExplanationFactItem, OptimizationRunRecord, SolverResultSummary
+from app.models.domain import (
+    ExplanationFactItem,
+    OptimizationRunRecord,
+    SolverExecutionStatus,
+    SolverResultSummary,
+)
 
 # Matches standalone numeric literals (not embedded inside alphanumeric IDs like EV-1 or ST-01)
 _NUMBER_RE = re.compile(r"(?<![A-Za-z0-9_-])[-+]?\d+(?:\.\d+)?(?![A-Za-z0-9_-])")
@@ -63,6 +68,16 @@ def extract_run_facts(run: OptimizationRunRecord) -> list[ExplanationFactItem]:
     )
 
     for res in run.results:
+        if res.status != SolverExecutionStatus.DONE or res.metrics is None:
+            reason = res.skip_reason or res.error_message or res.notes or res.status.value
+            facts.append(
+                ExplanationFactItem(
+                    category="solver",
+                    label=res.solver_id.value,
+                    value=f"status={res.status.value}, reason={reason}",
+                )
+            )
+            continue
         facts.append(
             ExplanationFactItem(
                 category="solver",
@@ -121,8 +136,15 @@ def extract_run_facts(run: OptimizationRunRecord) -> list[ExplanationFactItem]:
                 )
             )
 
-    # Binding / per-vehicle allocation facts from best feasible solver (or first result)
-    focus_res = best_res or (run.results[0] if run.results else None)
+    # Binding / per-vehicle allocation facts from best feasible solver (or first completed result)
+    focus_res = best_res or next(
+        (
+            r
+            for r in run.results
+            if r.status == SolverExecutionStatus.DONE and r.metrics is not None
+        ),
+        None,
+    )
     if focus_res is not None:
         per_vehicle_kwh: dict[str, float] = {}
         per_vehicle_slots: dict[str, int] = {}
@@ -172,7 +194,9 @@ def extract_run_facts(run: OptimizationRunRecord) -> list[ExplanationFactItem]:
     # Metric deltas between best feasible solver and greedy_edf baseline
     if (
         best_res is not None
+        and best_res.metrics is not None
         and baseline_res is not None
+        and baseline_res.metrics is not None
         and best_res.solver_id != baseline_res.solver_id
     ):
         score_delta = best_res.metrics.weighted_score - baseline_res.metrics.weighted_score
